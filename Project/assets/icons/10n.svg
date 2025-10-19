@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
+  <circle cx="50" cy="45" r="20" fill="#F0F8FF" opacity="0.6"/>
+  <path d="M15 25 Q25 15 35 25 Q45 15 55 25 Q65 15 75 25 Q80 30 75 35 Q65 40 55 35 Q45 45 35 35 Q25 40 15 35 Q10 30 15 25" fill="#708090" opacity="0.7"/>
+  <circle cx="25" cy="30" r="12" fill="#708090" opacity="0.6"/>
+  <circle cx="75" cy="30" r="10" fill="#708090" opacity="0.5"/>
+  <path d="M30 70 L35 85 M40 70 L45 85 M50 70 L55 85 M60 70 L65 85" stroke="#4169E1" stroke-width="2" opacity="0.8"/>
+  <circle cx="30" cy="75" r="1" fill="#4169E1" opacity="0.6"/>
+  <circle cx="40" cy="80" r="1.5" fill="#4169E1" opacity="0.5"/>
+  <circle cx="50" cy="78" r="1" fill="#4169E1" opacity="0.4"/>
+  <circle cx="60" cy="82" r="1.5" fill="#4169E1" opacity="0.3"/>
+  <circle cx="30" cy="30" r="1" fill="#FFFFFF" opacity="0.8"/>
+  <circle cx="70" cy="25" r="0.8" fill="#FFFFFF" opacity="0.6"/>
+  <circle cx="25" cy="70" r="0.6" fill="#FFFFFF" opacity="0.4"/>
+  <circle cx="75" cy="75" r="0.8" fill="#FFFFFF" opacity="0.5"/>
+</svg>

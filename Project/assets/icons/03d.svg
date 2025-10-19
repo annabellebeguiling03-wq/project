@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
+  <path d="M15 25 Q25 15 35 25 Q45 15 55 25 Q65 15 75 25 Q80 30 75 35 Q65 40 55 35 Q45 45 35 35 Q25 40 15 35 Q10 30 15 25" fill="#D3D3D3" opacity="0.8"/>
+  <circle cx="25" cy="30" r="12" fill="#D3D3D3" opacity="0.7"/>
+  <circle cx="50" cy="30" r="15" fill="#D3D3D3" opacity="0.6"/>
+  <circle cx="75" cy="30" r="10" fill="#D3D3D3" opacity="0.5"/>
+  <path d="M20 45 Q30 35 40 45 Q50 35 60 45 Q70 35 80 45 Q85 50 80 55 Q70 60 60 55 Q50 65 40 55 Q30 60 20 55 Q15 50 20 45" fill="#C0C0C0" opacity="0.6"/>
+</svg>
